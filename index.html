@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="A timed multiple-choice quiz with General Knowledge, Science, Bangladesh, and Tech questions." />
+  <title>Quiz Game — Md Imtiaz</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2316110c'/%3E%3Ctext x='32' y='46' text-anchor='middle' font-size='36' font-family='Georgia,serif' fill='%23f0c36a'%3E?%3C/text%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <button class="theme-toggle" type="button" aria-label="Toggle light and dark theme" title="Toggle theme">
+    <span class="theme-icon" aria-hidden="true"></span>
+  </button>
+
+  <main>
+    <section class="screen is-active" id="start-screen">
+      <p class="eyebrow">Quiz Game</p>
+      <h1>How much do you know?</h1>
+      <p class="lede">Pick a category, answer 10 timed questions, and try to beat your high score. Each question gives you 15 seconds.</p>
+      <div class="category-grid" id="categories"></div>
+    </section>
+
+    <section class="screen" id="play-screen" hidden>
+      <div class="play-top">
+        <div>
+          <p class="eyebrow" id="play-category"></p>
+          <p class="progress-label" id="progress-label"></p>
+        </div>
+        <div class="timer" id="timer" aria-live="polite">15</div>
+      </div>
+      <div class="progress" aria-hidden="true">
+        <div class="progress-bar" id="progress-bar"></div>
+      </div>
+      <h2 id="question-text"></h2>
+      <div class="options" id="options" role="list"></div>
+      <p class="score-live">Score: <span id="live-score">0</span></p>
+    </section>
+
+    <section class="screen" id="result-screen" hidden>
+      <p class="eyebrow">Results</p>
+      <h1 id="result-title">Nice work</h1>
+      <p class="result-score" id="result-score"></p>
+      <p class="lede" id="result-detail"></p>
+      <p class="high-score" id="high-score"></p>
+      <div class="result-actions">
+        <button type="button" class="btn btn-primary" id="retry-btn">Play again</button>
+        <button type="button" class="btn btn-ghost" id="home-btn">Choose category</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Built by <a href="https://github.com/imtiazmahmud3438-ops" target="_blank" rel="noopener noreferrer">Md Imtiaz</a></p>
+  </footer>
+
+  <script src="questions.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
