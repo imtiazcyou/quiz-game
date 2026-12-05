@@ -2,7 +2,7 @@
 
 A timed multiple-choice quiz with four categories: General Knowledge, Science, Bangladesh, and Tech.
 
-**Live demo:** [https://imtiazmahmud3438-ops.github.io/quiz-game/](https://imtiazmahmud3438-ops.github.io/quiz-game/)
+**Live demo:** [https://imtiazcyou.github.io/quiz-game/](https://imtiazcyou.github.io/quiz-game/)
 
 ![Screenshot of the quiz game category screen](screenshot.png)
 
